@@ -1,43 +1,48 @@
 import random
-import time
 print("=" * 44)
-print("   WELCOME TO THE SLEEPOVER!")
+print("   WELCOME TO FAMILY CHA TIME!")
 print("   FRIENDSIES: WOULD YOU RATHER?")
 print("=" * 44)
 print(r"""
-          /\\
-         /  \\
-        /____\\
-        | [] |
-        |____|
-     Let's get the sleepover started!
+                    
+                   
+                  🌟
+                 / \
+                /    \
+               / 🟡   \
+              /        \
+             / 🟣    🟠  \
+            /            \
+           / 🔴        🟢  \
+          /                \
+         / 🟡   🔵      🟣   \
+        /____________________\
+                ||||
+     Let's get the family cha time started!
 """)
-print("Grab a seat wherever we are and get ready for a silly challenge!\n")
-for i in range(5,0,-1):
-    time.sleep(1)
-    print(i)
-
+print("Grab a seat near the christmas tree and get ready for a silly challenge!\n")
 summercamp = []
-summercamp.append("Would you rather give up your phone for a year or give up all desserts for a year?")
-summercamp.append("Would you rather be famous for something embarrassing or completely unknown forever?")
-summercamp.append("Would you rather have a duck follow you everywhere or have a tiny horse live in your room?")
-summercamp.append("Would you rather sneeze glitter or hiccup like a chicken?")
-summercamp.append("Would you rather speak in song lyrics or rhyme every sentence?")
-summercamp.append("Would you rather have a laugh that sounds like a car alarm or a sneeze that sounds like a trumpet?")
-summercamp.append("Would you rather fight one giant hamster or 100 tiny penguins?")
-summercamp.append("Would you rather be able to pause time or rewind time?")
-summercamp.append("Would you rather be able to read minds or see 10 minutes into the future?")
-summercamp.append("Would you rather have unlimited money but no free time or unlimited free time but average money?")
-summercamp.append("Would you rather forget your past or never be able to make new memories?")  
-summercamp.append("Would you rather always be lucky or always make the right decisions?")
-summercamp.append("Would you rather be able to visit the past or the future?")
-summercamp.append("Would you rather have no Wi-Fi for a month or no music for a month?")
-summercamp.append("Would you rather have to wear the same outfit every day or eat the same meal every day?")
+summercamp.append("Would you rather give up your phone for a year or give up Christmas cookies for a year?")
+summercamp.append("Would you rather be famous for accidentally ruining Christmas dinner or completely unknown at the North Pole?")
+summercamp.append("Would you rather have a reindeer follow you everywhere or have a tiny elf live in your room?")
+summercamp.append("Would you rather sneeze snowflakes or hiccup like a jolly elf?")
+summercamp.append("Would you rather speak only in Christmas carol lyrics or rhyme every sentence like Santa?")
+summercamp.append("Would you rather have a laugh that sounds like sleigh bells or a sneeze that sounds like Santa's ""ho, ho, ho""?")
+summercamp.append("Would you rather race one giant reindeer or 100 tiny snowmen?")
+summercamp.append("Would you rather be able to pause time on Christmas Eve or rewind time to relive Christmas morning?")
+summercamp.append("Would you rather read Santa's mind or see 10 minutes into the future on Christmas Eve?")
+summercamp.append("Would you rather have unlimited money for Christmas presents but no free time or unlimited free time to celebrate but only one present?")
+summercamp.append("Would you rather forget every Christmas past or never make new Christmas memories?")  
+summercamp.append("Would you rather always get lucky finding the best Christmas gifts or always make the right holiday decisions?")
+summercamp.append("Would you rather visit Christmases of the past or see Christmas in the future?")
+summercamp.append("Would you rather have no Wi-Fi for a month of Christmas or no Christmas music for a month?")
+summercamp.append("Would you rather wear the same Christmas sweater every day or eat the same holiday meal every day?")
+
+print("\nThink of your answer and have fun!")
 
 for i in range(15):
-    input(random.choice(summercamp))
-
-print("\nYour campfire question:")
-print(random.choice(summercamp))
-print("\nThink of your answer and have fun!")
+    print()
+    print(random.choice(summercamp))
+    if i < 14:
+        input()
 
